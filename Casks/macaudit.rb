@@ -1,10 +1,10 @@
 cask "macaudit" do
-  version "0.1.3-72-gef896c7"
+  version "0.1.3-73-g1839871"
   # `version` and `sha256` are bumped by CI in
   # https://github.com/nickysemenza/macaudit after every merge to main
   # (versions like 0.1.3-5-gabc1234) and every tagged release; don't edit
   # them by hand.
-  sha256 "af4b1dc4e9c1479c7c49d3f6f5f1009f985fcd049c629de3c9778dcf058bb9d9"
+  sha256 "69ba1c4fe64515eac2d804de37365a4ac548aa104d4654a0996a6fb3642f4bba"
 
   url "https://github.com/nickysemenza/macaudit/releases/download/v#{version}/MacAudit-#{version}.zip"
   name "MacAudit"
