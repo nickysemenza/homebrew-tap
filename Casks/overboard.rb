@@ -1,10 +1,10 @@
 cask "overboard" do
-  version "0.10.1-30-g12d0a86"
+  version "0.10.1-31-g1679536"
   # `version` and `sha256` are bumped by CI in
   # https://github.com/nickysemenza/overboard after every merge to main
   # (versions like 0.10.1-13-gabc1234) and every tagged release; don't edit
   # them by hand.
-  sha256 "1959b16fcf68f6a103d89399b609777272470bd8984eefb368936ebfe00080a3"
+  sha256 "eb933970b0b674c91288b84a1f0639d1134d9b5417920838776454a189b64c2d"
 
   url "https://github.com/nickysemenza/overboard/releases/download/v#{version}/Overboard-#{version}.zip"
   name "Overboard"
