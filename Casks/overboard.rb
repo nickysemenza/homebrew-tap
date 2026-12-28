@@ -23,6 +23,8 @@ cask "overboard" do
 
   app "Overboard.app"
 
+  uninstall quit: "com.nickysemenza.overboard"
+
   zap trash: [
     "~/Library/Application Support/Overboard",
     "~/Library/Caches/com.nickysemenza.overboard",
